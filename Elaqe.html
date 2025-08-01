@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <title>Shopify Stilində Modern Dükan</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap');
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      overflow-x: hidden;
+    }
+    header {
+      background: white;
+      padding: 20px 40px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header .logo {
+      font-weight: 600;
+      font-size: 24px;
+      color: #111;
+      cursor: pointer;
+      user-select: none;
+    }
+    nav a {
+      margin-left: 30px;
+      font-weight: 500;
+      color: #555;
+      text-decoration: none;
+      position: relative;
+      transition: color 0.3s;
+    }
+    nav a::after {
+      content: '';
+      position: absolute;
+      width: 0%;
+      height: 2px;
+      bottom: -5px;
+      left: 0;
+      background-color: #ff6f61;
+      transition: width 0.3s;
+    }
+    nav a:hover {
+      color: #ff6f61;
+    }
+    nav a:hover::after {
+      width: 100%;
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      padding: 60px 40px;
+      background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+      border-radius: 0 0 50px 50px;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .hero-text {
+      max-width: 500px;
+      animation: fadeSlideIn 1s ease forwards;
+      opacity: 0;
+      transform: translateX(-50px);
+    }
+    .hero-text h1 {
+      font-size: 3.5rem;
+      color: #333;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+    .hero-text p {
+      font-size: 1.25rem;
+      color: #555;
+      margin-bottom: 30px;
+    }
+    .btn-primary {
+      background-color: #ff6f61;
+      color: white;
+      padding: 15px 40px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 35px;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(255,111,97,0.4);
+      transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+    .btn-primary:hover {
+      background-color: #e65c51;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(230,92,81,0.6);
+    }
+    .hero-image {
+      max-width: 450px;
+      animation: fadeSlideIn 1s ease forwards 0.3s;
+      opacity: 0;
+      transform: translateX(50px);
+    }
+    .hero-image img {
+      width: 100%;
+      border-radius: 30px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    }
+    @keyframes fadeSlideIn {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+    .products {
+      padding: 60px 40px;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+      gap: 40px;
+    }
+    .product-card {
+      background: white;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .product-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+    .product-card img {
+      max-width: 200px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      transition: transform 0.3s ease;
+    }
+    .product-card:hover img {
+      transform: scale(1.05);
+    }
+    .product-name {
+      font-weight: 600;
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: #222;
+      text-align: center;
+    }
+    .product-price {
+      color: #ff6f61;
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-bottom: 15px;
+    }
+    footer {
+      padding: 30px 40px;
+      background: #fff;
+      text-align: center;
+      color: #777;
+      font-size: 0.9rem;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="logo">ShopX</div>
+  <nav>
+    <a href="#hero">Ana Səhifə</a>
+    <a href="#products">Məhsullar</a>
+    <a href="#footer">Əlaqə</a>
+  </nav>
+</header>
+
+<section class="hero" id="hero">
+  <div class="hero-text">
+    <h1>Yenilikçi Məhsullar, Rahat Alış-veriş</h1>
+    <p>Ən yaxşı keyfiyyət və dizaynla sizə təqdim edirik.</p>
+    <button class="btn-primary">İndi Al</button>
+  </div>
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=600&q=80" alt="Məhsul" />
+  </div>
+</section>
+
+<section class="products" id="products">
+  <div class="product-card">
+    <img src="https://images.unsplash.com/photo-1512499617640-c2f9997b89b2?auto=format&fit=crop&w=400&q=80" alt="Məhsul 1" />
+    <div class="product-name">Minimalist Saat</div>
+    <div class="product-price">₼150</div>
+  </div>
+  <div class="product-card">
+    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=400&q=80" alt="Məhsul 2" />
+    <div class="product-name">Modern Sırğa</div>
+    <div class="product-price">₼75</div>
+  </div>
+  <div class="product-card">
+    <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=400&q=80" alt="Məhsul 3" />
+    <div class="product-name">Qəşəng Çanta</div>
+    <div class="product-price">₼220</div>
+  </div>
+</section>
+
+<footer id="footer">
+  &copy; 2025 ShopX. Bütün hüquqlar qorunur.
+</footer>
+
+</body>
+</html>
